@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c67cfd78.css",
+    "main.js": "/static/js/main.8ba2fa83.js",
+    "static/js/453.2f32ebdd.chunk.js": "/static/js/453.2f32ebdd.chunk.js",
+    "static/media/mental-health-2019924_1280.jpg": "/static/media/mental-health-2019924_1280.faec03d9f5b5b776abec.jpg",
+    "index.html": "/index.html",
+    "main.c67cfd78.css.map": "/static/css/main.c67cfd78.css.map",
+    "main.8ba2fa83.js.map": "/static/js/main.8ba2fa83.js.map",
+    "453.2f32ebdd.chunk.js.map": "/static/js/453.2f32ebdd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c67cfd78.css",
+    "static/js/main.8ba2fa83.js"
+  ]
+}
